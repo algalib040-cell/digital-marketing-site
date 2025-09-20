@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asadullah Al Galib - Digital Marketer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+  <!-- NAV -->
+  <header class="bg-white shadow-sm sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-r from-indigo-500 to-pink-500 flex items-center justify-center text-white font-bold">DM</div>
+        <div>
+          <h1 class="text-lg font-semibold">Asadullah Al Galib</h1>
+          <p class="text-xs text-gray-500 -mt-0.5">Digital Marketer & Growth Specialist</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#services" class="hover:text-indigo-600">Services</a>
+        <a href="#portfolio" class="hover:text-indigo-600">Portfolio</a>
+        <a href="#blog" class="hover:text-indigo-600">Blog</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#contact" class="px-4 py-2 bg-indigo-600 text-white rounded-lg shadow-sm hover:opacity-95">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-4xl sm:text-5xl font-extrabold leading-tight">I help businesses grow with data-driven digital marketing</h2>
+        <p class="mt-4 text-gray-600">Performance-focused SEO, paid ads, and content strategies that bring predictable leads and measurable ROI. Let's turn your marketing into a scalable growth engine.</p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-indigo-600 text-white px-4 py-2 rounded-lg font-medium shadow">Work with me</a>
+          <a href="#portfolio" class="inline-flex items-center gap-2 border px-4 py-2 rounded-lg">See portfolio</a>
+        </div>
+      </div>
+
+      <div class="order-first md:order-last">
+        <div class="rounded-xl overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1400&auto=format&fit=crop" alt="marketing dashboard" class="w-full h-64 object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="mt-16">
+      <h3 class="text-2xl font-semibold">Services</h3>
+      <p class="text-gray-600 mt-2">A concise stack of services designed to grow traffic, leads, and revenue.</p>
+
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-5 rounded-xl shadow-sm hover:shadow-md transition">
+          <h4 class="font-semibold">SEO & Content</h4>
+          <p class="mt-2 text-sm text-gray-600">Keyword research, on-page optimization, content that ranks and converts.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm hover:shadow-md transition">
+          <h4 class="font-semibold">Paid Ads (PPC)</h4>
+          <p class="mt-2 text-sm text-gray-600">Meta, Google & YouTube campaigns with full-funnel tracking.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm hover:shadow-md transition">
+          <h4 class="font-semibold">Social Media</h4>
+          <p class="mt-2 text-sm text-gray-600">Organic growth, content calendars, influencer partnerships.</p>
+        </div>
+        <div class="bg-white p-5 rounded-xl shadow-sm hover:shadow-md transition">
+          <h4 class="font-semibold">Analytics & CRO</h4>
+          <p class="mt-2 text-sm text-gray-600">Data tracking, A/B testing, conversion rate optimization.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="mt-16 bg-gradient-to-r from-white to-gray-50 p-6 rounded-xl">
+      <h3 class="text-2xl font-semibold">About me</h3>
+      <p class="text-gray-600 mt-2">I’m a digital marketer focused on measurable growth — combining performance advertising, SEO, and content to build predictable acquisition channels.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="mt-16">
+      <h3 class="text-2xl font-semibold">Get in touch</h3>
+      <p class="text-gray-600 mt-1">Tell me about your project — I’ll reply within 48 hours.</p>
+
+      <form class="bg-white p-6 rounded-xl shadow-sm mt-6">
+        <input type="text" placeholder="Your name" class="w-full border rounded-md px-3 py-2 text-sm mb-4" />
+        <input type="email" placeholder="you@example.com" class="w-full border rounded-md px-3 py-2 text-sm mb-4" />
+        <textarea placeholder="Tell me about your goals" class="w-full border rounded-md px-3 py-2 text-sm h-28 mb-4"></textarea>
+        <button type="submit" class="bg-indigo-600 text-white px-4 py-2 rounded-lg">Send message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-16 py-8 text-sm text-gray-500 text-center">
+      © <script>document.write(new Date().getFullYear())</script> Asadullah Al Galib — Digital Marketing. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
